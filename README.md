@@ -1,13 +1,11 @@
 <div align="center">
 
-<!-- 상단 핑크 그라데이션 배너 (리포지토리에 올린 banner.png 사용) -->
-<img src="./banner.png" width="100%" alt="Lunny0 Banner"/>
-
-<br/>
+<!-- 상단 핑크 그라데이션 웨이브 배너 (URL로 직접 불러오기) -->
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:FF9A9E,50:FAD0C4,100:FECFEF&amp;height=200&amp;section=header&amp;text=Lunny0&amp;fontSize=72&amp;fontColor=ffffff&amp;fontAlignY=38&amp;desc=Founder%20%26%20Lead%20Developer%20at%20Studio%20Sia&amp;descAlignY=60&amp;descSize=18" width="100%" alt="Lunny0 Header"/>
 
 <!-- 타이핑 애니메이션 -->
 <a href="https://github.com/Lunny0">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;pause=1000&amp;color=EC407A&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=Building+web+platforms+%26+Discord+bots;Founder+of+Studio+Sia+(harin.im);Full-Stack+Dev+%7C+Self-Hosting+%7C+Stage+Tech" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;pause=1000&amp;color=EC407A&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=Building+web+platforms+%26+Discord+bots;Founder+of+Studio+Sia+(harin.im);Full-Stack+Dev+%7C+Self-Hosting+%7C+Stage+Tech" alt="Typing SVG"/>
 </a>
 
 <br/>
@@ -92,13 +90,11 @@
 
 <div align="center">
 
-<!-- 투명 배경(bg_color=00000000)으로 다크/라이트 모드 모두 자연스럽게 표시 -->
 <img src="https://github-readme-stats.vercel.app/api?username=Lunny0&amp;show_icons=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=EC407A&amp;icon_color=F48FB1&amp;text_color=999999" height="165" alt="GitHub Stats"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lunny0&amp;layout=compact&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=EC407A&amp;text_color=999999" height="165" alt="Top Languages"/>
 
 <br/>
 
-<!-- 연속 커밋(Streak) 카드 -->
 <img src="https://streak-stats.demolab.com?user=Lunny0&amp;hide_border=true&amp;background=00000000&amp;ring=EC407A&amp;fire=F48FB1&amp;currStreakLabel=EC407A&amp;sideLabels=999999&amp;currStreakNum=EC407A&amp;sideNums=999999&amp;dates=888888" height="165" alt="GitHub Streak"/>
 
 </div>
@@ -114,3 +110,6 @@
 <div align="center">
   <sub>© Studio Sia · Made with 💗 by Lunny0</sub>
 </div>
+
+<!-- 하단 핑크 그라데이션 웨이브 푸터 -->
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:FECFEF,50:FAD0C4,100:FF9A9E&amp;height=110&amp;section=footer" width="100%" alt="Lunny0 Footer"/>
