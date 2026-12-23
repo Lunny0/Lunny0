@@ -1,11 +1,13 @@
 <div align="center">
 
-<!-- 상단 핑크 그라데이션 웨이브 배너 (URL로 직접 불러오기) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:FF9A9E,50:FAD0C4,100:FECFEF&amp;height=200&amp;section=header&amp;text=Lunny0&amp;fontSize=72&amp;fontColor=ffffff&amp;fontAlignY=38&amp;desc=Founder%20%26%20Lead%20Developer%20at%20Studio%20Sia&amp;descAlignY=60&amp;descSize=18" width="100%" alt="Lunny0 Header"/>
-
-<!-- 타이핑 애니메이션 -->
+<!-- 상단 타이틀 (잘 뜨는 readme-typing-svg 활용) -->
 <a href="https://github.com/Lunny0">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;pause=1000&amp;color=EC407A&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=Building+web+platforms+%26+Discord+bots;Founder+of+Studio+Sia+(harin.im);Full-Stack+Dev+%7C+Self-Hosting+%7C+Stage+Tech" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;weight=700&amp;size=42&amp;pause=10000&amp;color=F48FB1&amp;center=true&amp;vCenter=true&amp;width=600&amp;height=70&amp;lines=Lunny0" alt="Lunny0"/>
+</a>
+
+<!-- 서브 타이핑 애니메이션 -->
+<a href="https://github.com/Lunny0">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;pause=1000&amp;color=EC407A&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=40&amp;lines=Building+web+platforms+%26+Discord+bots;Founder+of+Studio+Sia+(harin.im);Full-Stack+Dev+%7C+Self-Hosting+%7C+Stage+Tech" alt="Typing SVG"/>
 </a>
 
 <br/>
