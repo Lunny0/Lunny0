@@ -1,80 +1,94 @@
 <div align="center">
 
-<!-- GitAscii Terminal Header -->
-<img src="https://gitascii.com/api/Lunny0?theme=terminal" alt="Lunny0 Terminal Profile" width="100%"/>
+<!-- 상단 타이핑 헤더 -->
+<a href="https://github.com/Lunny0">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&amp;weight=700&amp;size=36&amp;pause=2000&amp;color=F48FB1&amp;center=true&amp;vCenter=true&amp;width=700&amp;height=60&amp;lines=Hi%2C+I'm+Lunny0+%F0%9F%91%8B;Founder+%40+Studio+Sia;Full-Stack+%26+Infra+Builder" alt="Lunny0"/>
+</a>
 
-<br/><br/>
+<p>
+  <strong>김루니 (Lunny0)</strong> · Founder &amp; Lead Developer at <strong>Studio Sia</strong><br/>
+  디스코드 봇 · 웹 플랫폼 · 홈서버 인프라 · 무대 음향/조명
+</p>
 
-<!-- Links & Badges -->
-<a href="https://harin.im"><img src="https://img.shields.io/badge/HARIN-harin.im-F48FB1?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="Harin"/></a>
-<a href="https://dicojob.co.kr"><img src="https://img.shields.io/badge/DICOJOB-dicojob.co.kr-EC407A?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white" alt="DicoJob"/></a>
-<a href="https://stdsia.com"><img src="https://img.shields.io/badge/STUDIO%20SIA-stdsia.com-18181B?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=F48FB1" alt="Studio Sia"/></a>
-<img src="https://komarev.com/ghpvc/?username=Lunny0&amp;label=VIEWS&amp;color=EC407A&amp;style=for-the-badge" alt="Profile Views"/>
+<!-- 핵심 링크 -->
+<p>
+  <a href="https://harin.im"><img src="https://img.shields.io/badge/Harin-harin.im-F48FB1?style=flat-square&amp;logo=discord&amp;logoColor=white" alt="Harin"/></a>
+  <a href="https://dicojob.co.kr"><img src="https://img.shields.io/badge/DicoJob-dicojob.co.kr-EC407A?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="DicoJob"/></a>
+  <a href="https://stdsia.com"><img src="https://img.shields.io/badge/Studio%20Sia-stdsia.com-18181B?style=flat-square&amp;logo=googlechrome&amp;logoColor=F48FB1" alt="Studio Sia"/></a>
+  <img src="https://komarev.com/ghpvc/?username=Lunny0&amp;label=Views&amp;color=EC407A&amp;style=flat-square" alt="Views"/>
+</p>
 
 </div>
 
-<br/>
+---
 
-```bash
-$ whoami
-> 김루니 (Lunny0) — Founder & Lead Developer at Studio Sia (스튜디오 시아)
-> Based in Anyang, South Korea
+### `ABOUT`
 
-$ cat focus.txt
-> Discord Bot & Web Dashboard Engineering (harin.im)
-> Self-Hosted Infrastructure (Raspberry Pi 4B, Docker, Cloudflare, WireGuard)
-> Stage Sound & Lighting Console Operation (X32 / Tiger Touch II / grandMA2)
-```
+> **안양(Anyang, KR)**을 기반으로 **스튜디오 시아(Studio Sia)**를 운영하고 있습니다.  
+> **하린(harin.im)**을 중심으로 웹 대시보드와 디스코드 봇을 설계·개발하며,  
+> **Raspberry Pi 4B · Docker · Cloudflare · WireGuard**로 직접 인프라를 굴립니다.  
+> 무대 현장에서는 **Behringer X32 · Avolites Tiger Touch II · grandMA2** 콘솔도 다룹니다.
 
 ---
 
-### `01` · Active Projects
+### `PROJECTS`
 
-| Service | Description | Stack | Status |
+| Project | Summary | Stack | Status |
 | :--- | :--- | :--- | :---: |
-| **[Harin (하린)](https://harin.im)** | 올인원 디스코드 봇 & 웹 대시보드 (24-bit Lavalink, 린뱅크, 하린 오피스, 스마트 클린, 클라우드 AI) | `Node.js` `Discord.js` `MongoDB` | `LIVE` |
-| **[DicoJob (디코잡)](https://dicojob.co.kr)** | 디스코드 서버 운영자와 개발자·디자이너·스태프를 연결하는 구인·구직 플랫폼 | `Next.js` `TypeScript` `OAuth2` | `LIVE` |
-| **타로 아틀리에** | 스튜디오 시아 x 티룸 타로 웹 플랫폼 리뉴얼 | `Next.js` `Tailwind CSS` | `DEV` |
-| **mc.harin.im** | Purpur 기반 커스텀 리소스팩 & 스크립트 마인크래프트 서버 | `Purpur` `LuckPerms` | `RUN` |
+| **[하린 (Harin)](https://harin.im)** | 올인원 디스코드 봇 & 웹 대시보드 (Lavalink · 린뱅크 · 하린 오피스 · 스마트 클린 · 클라우드 AI) | `Node.js` `Discord.js` `MongoDB` | 🟢 `LIVE` |
+| **[디코잡 (DicoJob)](https://dicojob.co.kr)** | 디스코드 서버 운영자와 개발자·디자이너·스태프 매칭 플랫폼 | `Next.js` `TypeScript` `OAuth2` | 🟢 `LIVE` |
+| **타로 아틀리에** | 스튜디오 시아 x 티룸 타로 웹 플랫폼 | `Next.js` `Tailwind CSS` | 🟡 `DEV` |
+| **mc.harin.im** | Purpur 기반 커스텀 리소스팩 & 스크립트 마인크래프트 서버 | `Purpur` `LuckPerms` | 🟢 `RUN` |
 
 ---
 
-### `02` · Tech Stack
+### `STACK`
 
-```text
-Frontend    : TypeScript, JavaScript, Next.js, React, Tailwind CSS
-Backend/Bot : Node.js, Express, Python, Discord.js, Lavalink
-Data/Queue  : MongoDB, RabbitMQ
-Infra/Ops   : Docker, Cloudflare, Raspberry Pi 4B, WireGuard, PM2, Git
-```
-
-<div align="center">
-
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-18181B?style=flat-square&amp;logo=typescript&amp;logoColor=3178C6" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/JavaScript-18181B?style=flat-square&amp;logo=javascript&amp;logoColor=F7DF1E" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/Next.js-18181B?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js"/>
-  <img src="https://img.shields.io/badge/React-18181B?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-18181B?style=flat-square&amp;logo=tailwindcss&amp;logoColor=06B6D4" alt="Tailwind CSS"/>
-  <img src="https://img.shields.io/badge/Node.js-18181B?style=flat-square&amp;logo=nodedotjs&amp;logoColor=339933" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Python-18181B?style=flat-square&amp;logo=python&amp;logoColor=3776AB" alt="Python"/>
-  <img src="https://img.shields.io/badge/Discord.js-18181B?style=flat-square&amp;logo=discord&amp;logoColor=5865F2" alt="Discord.js"/>
-</p>
-<p>
-  <img src="https://img.shields.io/badge/MongoDB-18181B?style=flat-square&amp;logo=mongodb&amp;logoColor=47A248" alt="MongoDB"/>
-  <img src="https://img.shields.io/badge/RabbitMQ-18181B?style=flat-square&amp;logo=rabbitmq&amp;logoColor=FF6600" alt="RabbitMQ"/>
-  <img src="https://img.shields.io/badge/Docker-18181B?style=flat-square&amp;logo=docker&amp;logoColor=2496ED" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Cloudflare-18181B?style=flat-square&amp;logo=cloudflare&amp;logoColor=F38020" alt="Cloudflare"/>
-  <img src="https://img.shields.io/badge/Raspberry%20Pi-18181B?style=flat-square&amp;logo=raspberrypi&amp;logoColor=F48FB1" alt="Raspberry Pi"/>
-  <img src="https://img.shields.io/badge/WireGuard-18181B?style=flat-square&amp;logo=wireguard&amp;logoColor=EC407A" alt="WireGuard"/>
-  <img src="https://img.shields.io/badge/PM2-18181B?style=flat-square&amp;logo=pm2&amp;logoColor=2B037A" alt="PM2"/>
-</p>
-
-</div>
+<table>
+  <tr>
+    <td width="160"><strong>Frontend</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript"/>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js"/>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React"/>
+      <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS"/>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Backend &amp; Bot</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js"/>
+      <img src="https://img.shields.io/badge/Express-000000?style=flat-square&amp;logo=express&amp;logoColor=white" alt="Express"/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"/>
+      <img src="https://img.shields.io/badge/Discord.js-5865F2?style=flat-square&amp;logo=discord&amp;logoColor=white" alt="Discord.js"/>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Data &amp; Infra</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB"/>
+      <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&amp;logo=rabbitmq&amp;logoColor=white" alt="RabbitMQ"/>
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker"/>
+      <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&amp;logo=cloudflare&amp;logoColor=white" alt="Cloudflare"/>
+      <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&amp;logo=raspberrypi&amp;logoColor=white" alt="Raspberry Pi"/>
+      <img src="https://img.shields.io/badge/WireGuard-88171A?style=flat-square&amp;logo=wireguard&amp;logoColor=white" alt="WireGuard"/>
+      <img src="https://img.shields.io/badge/PM2-2B037A?style=flat-square&amp;logo=pm2&amp;logoColor=white" alt="PM2"/>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Stage Gear</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Behringer-X32-18181B?style=flat-square" alt="X32"/>
+      <img src="https://img.shields.io/badge/Avolites-Tiger%20Touch%20II-18181B?style=flat-square" alt="Tiger Touch II"/>
+      <img src="https://img.shields.io/badge/MA%20Lighting-grandMA2-18181B?style=flat-square" alt="grandMA2"/>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### `03` · GitHub Activity
+### `STATS`
 
 <div align="center">
 
@@ -90,5 +104,5 @@ Infra/Ops   : Docker, Cloudflare, Raspberry Pi 4B, WireGuard, PM2, Git
 ---
 
 <div align="center">
-  <code>© Studio Sia · Lunny0</code>
+  <sub>© Studio Sia · Made with 💗 by Lunny0</sub>
 </div>
